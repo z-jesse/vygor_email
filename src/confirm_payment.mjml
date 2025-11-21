@@ -1,0 +1,74 @@
+<mjml>
+    <mj-head>
+        <mj-include path="../_styles.mjml" />
+
+        <mj-attributes>
+            <mj-class name="details" 
+                align="left"
+                color="#222222"
+                font-size="16px"
+            />
+            <mj-class name="details_secondary_section" 
+                text-align="left"
+                padding="4px 0"
+            />
+            <mj-class name="details_icon_column" 
+                vertical-align="middle"
+                width="80px"
+                padding="0 16px 0 40px"
+            />
+        </mj-attributes>
+    </mj-head>
+    <mj-body>
+        <mj-wrapper>
+
+            <mj-include path="../components/_header.mjml" />
+
+            <mj-section>
+                <mj-column>
+                    <mj-text mj-class="header">
+                        Payment Confirmation
+                    </mj-text>
+                    <mj-image src="https://res.cloudinary.com/drihq534t/image/upload/v1747530597/emoji_receipt_x9k4mi.png" alt="Emoji Bags" mj-class="emoji" />
+                </mj-column>
+            </mj-section>
+
+            <mj-section>
+                <mj-column>
+                    <mj-table mj-class="paragraph" color="#FFFFFF">
+                        <mj-raw>
+                            {{#each item_list}}
+                        </mj-raw> 
+                        <tr>
+                            <td style="text-align: left">
+                                {{{this.name}}}
+                            </td>
+                            <td style="text-align: right">
+                                {{{this.price}}}
+                            </td>
+                        </tr>
+                        <mj-raw>
+                            {{/each}}
+                        </mj-raw>
+                    </mj-table>
+
+                    <mj-divider border-width="1px" border-color="#474747"/>
+
+                    <mj-table mj-class="paragraph" color="#FFFFFF">
+                        <tr>
+                            <td>
+                                <h3 style="text-align: left">Total</h3>
+                            </td>
+                            <td>
+                                <h3 style="text-align: right">{{{price_total}}}</h3>
+                            </td>
+                        </tr>
+                    </mj-table>
+                </mj-column>
+            </mj-section>
+
+            <mj-include path="../components/_footer.mjml" />
+
+        </mj-wrapper>
+    </mj-body>
+</mjml>

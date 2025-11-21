@@ -1,0 +1,38 @@
+<mjml>
+    <mj-head>
+        <mj-include path="../_styles.mjml" />
+    </mj-head>
+    <mj-body>
+        <mj-wrapper>
+
+            <mj-include path="../components/_header.mjml" />
+
+            <mj-section>
+                <mj-column>
+                    <mj-text mj-class="header">
+                        Hello!
+                    </mj-text>
+                    <mj-image src="https://res.cloudinary.com/drihq534t/image/upload/v1746592584/emoji_smile_wyeiqj.png" alt="Salute Emoji" mj-class="emoji" />
+                    <mj-text mj-class="header">
+                        Welcome to<br /> {{studio_name}}
+                    </mj-text>
+                </mj-column>
+            </mj-section>
+
+            <mj-section>
+                <mj-column>
+                    <mj-text mj-class="paragraph">
+                        {{studio_name}} uses VygorAI to help you easily manage your bookings, memberships, and profile. Continue below to complete your account registration.
+                    </mj-text>
+                    <mj-spacer height="32px" />
+                    <mj-button href="https://www.vygorai.com/signup">
+                        Complete Registration
+                    </mj-button>
+                </mj-column>
+            </mj-section>
+
+            <mj-include path="../components/_footer.mjml" />
+
+        </mj-wrapper>
+    </mj-body>
+</mjml>

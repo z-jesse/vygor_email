@@ -1,0 +1,41 @@
+<mj-font name="Figtree" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&amp;display=swap" />
+
+<mj-attributes>
+    <mj-all 
+        font-family="Figtree, Helvetica, Arial, sans-serif" 
+    />
+    <mj-body 
+        background-color="#444444" 
+    />
+    <mj-wrapper 
+        background-color="#1F1E1D"
+    />
+    <mj-text 
+        color="#FFFFFF"
+        align="center"
+    />
+    <mj-button 
+        background-color="#CCC395"
+        border-radius="0"
+        color="#222222"
+        font-size="18px"
+        font-weight="bold"
+    />
+    <mj-class name="header" 
+        font-size="36px"
+        font-weight="bold"
+    />
+    <mj-class name="paragraph" 
+        font-size="18px"
+        font-weight="regular"
+        line-height="1.4"
+    />
+    <mj-class name="emoji" 
+        width="500px"
+        padding="0"
+        border-radius="16px"
+    />
+</mj-attributes>
+
+<mj-style inline="inline">
+</mj-style>

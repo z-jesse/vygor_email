@@ -1,0 +1,53 @@
+name: MJML to SendGrid Deployment Pipeline
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  run-script:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: '3.13'
+        cache: 'pip'
+
+    - name: Install Python dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+
+    - name: Set up Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: '22'
+
+    - run: npm install -g mjml
+
+    - name: Restore output cache
+      uses: actions/cache@v4
+      with:
+        path: output_cache.json
+        key: output-cache-${{ hashFiles('output_cache.json') }}
+        restore-keys: |
+            output-cache-
+
+    - name: Run deployment script
+      env:
+        SENDGRID_API_KEY: ${{ secrets.SENDGRID_API_KEY }}
+      run: python deploy.py
+
+    - name: Update output cache
+      uses: actions/cache@v4
+      with:
+        path: output_cache.json
+        key: output-cache-${{ hashFiles('output_cache.json') }}

@@ -1,0 +1,34 @@
+<mjml>
+    <mj-head>
+        <mj-include path="../_styles.mjml" />
+    </mj-head>
+    <mj-body>
+        <mj-wrapper>
+
+            <mj-include path="../components/_header.mjml" />
+
+            <mj-section>
+                <mj-column>
+                    <mj-text mj-class="header">
+                        Sorry to see you go!
+                    </mj-text>
+                    <mj-image src="https://res.cloudinary.com/drihq534t/image/upload/v1746592584/emoji_wave_abmlxa.png" alt="Salute Emoji" mj-class="emoji" />
+                    <mj-text mj-class="header">
+                        Your {{membership_name}} has been canceled.
+                    </mj-text>
+                </mj-column>
+            </mj-section>
+
+            <mj-section>
+                <mj-column>
+                    <mj-text mj-class="paragraph">
+                        Hi {{first_name}}. This is a cancellation confirmation for your {{membership_name}} at {{studio_name}}. Your membership access will end on {{membership_end_date}}. If this was a mistake, you can <a href="{{resubscribe_link}}" target="_blank" style="color: #CCC395;">resubscribe here</a> or contact {{studio_name}}.
+                    </mj-text>
+                </mj-column>
+            </mj-section>
+
+            <mj-include path="../components/_footer.mjml" />
+
+        </mj-wrapper>
+    </mj-body>
+</mjml>

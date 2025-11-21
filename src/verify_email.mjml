@@ -1,0 +1,34 @@
+<mjml>
+    <mj-head>
+        <mj-include path="../_styles.mjml" />
+    </mj-head>
+    <mj-body>
+        <mj-wrapper>
+
+            <mj-include path="../components/_header.mjml" />
+
+            <mj-section>
+                <mj-column>
+                    <mj-text mj-class="header">
+                        Verify your email address
+                    </mj-text>
+                    <mj-image src="https://res.cloudinary.com/drihq534t/image/upload/v1746611643/emoji_disguise_ssxptg.png" alt="Disguised Emoji" mj-class="emoji" />
+                    <mj-text mj-class="header">
+                        {{verification_code}}
+                    </mj-text>
+                </mj-column>
+            </mj-section>
+
+            <mj-section>
+                <mj-column>
+                    <mj-text mj-class="paragraph">
+                        If you did not request this verification code, please contact us immediately so we can help secure your account. The code will expire in 30 minutes.
+                    </mj-text>
+                </mj-column>
+            </mj-section>
+
+            <mj-include path="../components/_footer.mjml" />
+
+        </mj-wrapper>
+    </mj-body>
+</mjml>

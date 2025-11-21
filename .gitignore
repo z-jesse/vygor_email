@@ -1,0 +1,18 @@
+# Ignore Python virtual environment
+_venv/
+venv/
+
+# Ignore output folder
+output/
+
+# Ignore output cache
+output_cache.json
+
+# Ignore node_modules
+node_modules/
+
+# Optional: Python-related ignores
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
