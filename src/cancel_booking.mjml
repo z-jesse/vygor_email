@@ -39,7 +39,7 @@
             <mj-section>
                 <mj-column>
                     <mj-text mj-class="paragraph">
-                        Hi {{first_name}}. This is a cancellation confirmation for the booking details below. If this was a mistake, you can <a href="{{rebook_link}}" target="_blank" style="color: #CCC395;">rebook here</a>.
+                        Hi {{first_name}}. Your booking for the details below has been successfully canceled.
                     </mj-text>
                 </mj-column>
             </mj-section>
@@ -83,8 +83,9 @@
                     <mj-image src="https://res.cloudinary.com/drihq534t/image/upload/v1746617636/icon_location_dpf5ms.png" alt="Pin" padding="0" />
                 </mj-column>
                 <mj-column vertical-align="middle">
+                    <!-- maybe some issue with mobile here  -->
                     <mj-text mj-class="details" padding="0">
-                        {{location}} TODO FIX MOBILE
+                        {{location}}
                     </mj-text>
                 </mj-column>
             </mj-section>
