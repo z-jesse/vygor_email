@@ -73,6 +73,14 @@
                         </tr>
                         <tr>
                             <td width="40px">
+                                <img src="https://res.cloudinary.com/drihq534t/image/upload/v1766370276/people-circle_user-circle_bnqj0f.png" alt="Profile" style="display: block;" />
+                            </td>
+                            <td>
+                                <p style="font-size: 16px; line-height: 0.8;">{{teacher}}</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td width="40px">
                                 <img src="https://res.cloudinary.com/drihq534t/image/upload/v1746617636/icon_location_dpf5ms.png" alt="Pin" style="display: block;" />
                             </td>
                             <td>
