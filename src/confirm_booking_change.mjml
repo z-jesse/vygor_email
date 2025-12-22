@@ -1,0 +1,102 @@
+<mjml>
+    <mj-head>
+        <mj-include path="../_styles.mjml" />
+
+        <mj-attributes>
+            <mj-class name="details" 
+                align="left"
+                color="#222222"
+                font-size="16px"
+            />
+            <mj-class name="details_secondary_section" 
+                text-align="left"
+                padding="4px 0"
+            />
+            <mj-class name="details_icon_column" 
+                vertical-align="middle"
+                width="80px"
+                padding="0 16px 0 40px"
+            />
+        </mj-attributes>
+    </mj-head>
+    <mj-body>
+        <mj-wrapper>
+
+            <mj-include path="../components/_header.mjml" />
+
+            <mj-section>
+                <mj-column>
+                    <mj-text mj-class="header">
+                        {{studio_name}}
+                    </mj-text>
+                    <mj-image src="{{image_link}}" alt="Hero Image" mj-class="emoji" />
+                    <mj-text mj-class="header">
+                        Your class has been updated.
+                    </mj-text>
+                </mj-column>
+            </mj-section>
+
+            <mj-section>
+                <mj-column>
+                    <mj-text mj-class="paragraph">
+                        Hi {{first_name}}. Some changes have been made to your booking. The updated details are below.
+                    </mj-text>
+                </mj-column>
+            </mj-section>
+
+        </mj-wrapper>
+
+        <mj-wrapper background-color="#CCC395">
+            
+            <mj-section padding="0">
+                <mj-column>
+                    <mj-text mj-class="details" font-size="28px" font-weight="bold">
+                        {{class_name}}
+                    </mj-text>
+
+                     <mj-table padding-left="40px">
+                        <tr>
+                            <td width="40px">
+                                <img src="https://res.cloudinary.com/drihq534t/image/upload/v1746615346/icon_calendar_dwt1z1.png" alt="Calendar" style="display: block;" />
+                            </td>
+                            <td>
+                                <p style="font-size: 16px; line-height: 0.8;">{{date}}</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td width="40px">
+                                <img src="https://res.cloudinary.com/drihq534t/image/upload/v1746617636/icon_time_bf0ueg.png" alt="Clock" style="display: block;" />
+                            </td>
+                            <td>
+                                <p style="font-size: 16px; line-height: 0.8;">{{time}}</p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td width="40px">
+                                <img src="https://res.cloudinary.com/drihq534t/image/upload/v1746617636/icon_location_dpf5ms.png" alt="Pin" style="display: block;" />
+                            </td>
+                            <td>
+                                <p style="font-size: 16px; line-height: 0.8;">{{location}}</p>
+                            </td>
+                        </tr>
+                    </mj-table>
+                </mj-column>
+            </mj-section>
+
+        </mj-wrapper>
+
+        <mj-wrapper>
+
+            <mj-section>
+                <mj-column>
+                    <mj-text mj-class="paragraph">
+                        {{class_description}}
+                    </mj-text>
+                </mj-column>
+            </mj-section>
+
+            <mj-include path="../components/_footer.mjml" />
+
+        </mj-wrapper>
+    </mj-body>
+</mjml>
