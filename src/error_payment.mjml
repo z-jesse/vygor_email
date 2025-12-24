@@ -22,7 +22,7 @@
             <mj-section>
                 <mj-column>
                     <mj-text mj-class="paragraph">
-                        There was an issue with processing your payment for this transaction. Common issues may include missing payment methods or card expiry. Please update your payment information and try again or contact support.
+                        There was an issue with processing your payment for this transaction. Common issues may include missing payment methods or card expiry. Please update your payment information, and we'll try again the next day.
                     </mj-text>
                     <mj-spacer height="32px" />
                 </mj-column>
