@@ -22,7 +22,7 @@
             <mj-section>
                 <mj-column>
                     <mj-text mj-class="paragraph">
-                        For your upcoming renewal with {{studio_name}}, there may be an issue with processing your payment. Common issues may include missing payment methods or card expiry. Please update your payment information to prevent any issues with upcoming access.
+                        For your upcoming renewal with {{studio_name}}, there may be an issue with processing your payment. Common issues may include missing payment methods or card expiry. Please <a href="https://www.vygorai.com/login" target="_blank" style="color: #CCC395;">update your payment information</a> to prevent any issues with upcoming access.
                     </mj-text>
                     <mj-spacer height="32px" />
                 </mj-column>

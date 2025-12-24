@@ -54,7 +54,7 @@
                         {{class_name}}
                     </mj-text>
 
-                     <mj-table padding-left="40px">
+                    <mj-table padding-left="40px">
                         <tr>
                             <td width="40px">
                                 <img src="https://res.cloudinary.com/drihq534t/image/upload/v1746615346/icon_calendar_dwt1z1.png" alt="Calendar" style="display: block;" />
