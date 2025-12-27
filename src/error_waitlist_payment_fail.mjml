@@ -9,10 +9,10 @@
 
             <mj-section>
                 <mj-column>
-                    <mj-text mj-class="header">
+                    <!-- <mj-text mj-class="header">
                         Sorry, something went wrong!
-                    </mj-text>
-                    <mj-image src="https://res.cloudinary.com/drihq534t/image/upload/v1763690108/emoji_sad_ik6gb8.png" alt="Salute Emoji" mj-class="emoji" />
+                    </mj-text> -->
+                    <!-- <mj-image src="https://res.cloudinary.com/drihq534t/image/upload/v1763690108/emoji_sad_ik6gb8.png" alt="Salute Emoji" mj-class="emoji" /> -->
                     <mj-text mj-class="header">
                         You have been removed from the waitlist.
                     </mj-text>
