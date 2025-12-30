@@ -93,7 +93,6 @@ for file_mjml in (root / 'src').glob('*.mjml'):
         version_data = {
             "name": TEMPLATE_VERSION_NAME,
             "html_content": html_content,
-            "subject": file_mjml.stem,
             "editor": "code"
         }
 
