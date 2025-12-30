@@ -9,10 +9,10 @@
 
             <mj-section>
                 <mj-column>
-                    <mj-text mj-class="header">
+                    <!-- <mj-text mj-class="header">
                         {{studio_name}}
-                    </mj-text>
-                    <mj-image src="https://res.cloudinary.com/drihq534t/image/upload/v1763690108/emoji_sad_ik6gb8.png" alt="Salute Emoji" mj-class="emoji" />
+                    </mj-text> -->
+                    <!-- <mj-image src="https://res.cloudinary.com/drihq534t/image/upload/v1763690108/emoji_sad_ik6gb8.png" alt="Salute Emoji" mj-class="emoji" /> -->
                     <mj-text mj-class="header">
                         Upcoming renewal needs your attention.
                     </mj-text>
