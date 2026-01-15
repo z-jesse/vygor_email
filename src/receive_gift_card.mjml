@@ -1,0 +1,38 @@
+<mjml>
+    <mj-head>
+        <mj-include path="../_styles.mjml" />
+    </mj-head>
+    <mj-body>
+        <mj-wrapper>
+
+            <mj-include path="../components/_header.mjml" />
+
+            <mj-section>
+                <mj-column>
+                    <mj-text mj-class="header">
+                        Your gift card has arrived!
+                    </mj-text>
+                    <mj-image src="https://res.cloudinary.com/drihq534t/image/upload/v1768270771/emoji_ribbon_w9xird.png" alt="Salute Emoji" mj-class="emoji" />
+                    <mj-text mj-class="header">
+                        {{code}}
+                    </mj-text>
+                </mj-column>
+            </mj-section>
+
+            <mj-section>
+                <mj-column>
+                    <mj-text mj-class="paragraph">
+                        {{custom_message}}
+                    </mj-text>
+                    <mj-spacer height="32px" />
+                    <mj-button href="{{reset_link}}">
+                        Explore Classes
+                    </mj-button>
+                </mj-column>
+            </mj-section>
+
+            <mj-include path="../components/_footer.mjml" />
+
+        </mj-wrapper>
+    </mj-body>
+</mjml>
