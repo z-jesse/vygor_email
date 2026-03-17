@@ -28,7 +28,7 @@
                 </mj-column>
             </mj-section>
 
-            <mj-include path="../components/_footer.mjml" />
+            <mj-include path="../components/footer_vygor.mjml" />
 
         </mj-wrapper>
     </mj-body>
