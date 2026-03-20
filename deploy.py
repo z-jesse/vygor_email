@@ -16,6 +16,7 @@ def hash_file(filepath):
 
 
 root = Path(__file__).parent
+mjml_cmd = 'mjml.cmd' if os.name == 'nt' else 'mjml'
 output_dir = root / 'output'
 TEMPLATE_VERSION_NAME = 'latest'
 
@@ -26,7 +27,7 @@ template_sg_version_ids = {}
 
 # Source cache loading
 try:
-    with open('output_cache.json', 'r') as f:
+    with open(root / 'output_cache.json', 'r') as f:
         output_cache = json.load(f)
 except Exception as e:
     print(f'Error reading source cache: {e}')
@@ -36,49 +37,62 @@ except Exception as e:
 sg = SendGridAPIClient(os.environ.get('SENDGRID_API_KEY'))
 
 # Query SendGrid for template ids
-params = {"generations": "dynamic", "page_size": 10}
-count = 0
+offline = False
+try:
+    params = {"generations": "dynamic", "page_size": 10}
+    count = 0
 
-while True:    
-    response = sg.client.templates.get(query_params=params)
-    response_json = json.loads(response.body.decode('utf-8'))
+    while True:
+        response = sg.client.templates.get(query_params=params)
+        response_json = json.loads(response.body.decode('utf-8'))
 
-    for template in response_json['result']:
-        template_sg_ids[template['name']] = template['id']
-        count += 1
+        for template in response_json['result']:
+            template_sg_ids[template['name']] = template['id']
+            count += 1
 
-        for version in template['versions']:
-            if version['name'] == TEMPLATE_VERSION_NAME:
-                template_sg_version_ids[template['name']] = version['id']
-                break
+            for version in template['versions']:
+                if version['name'] == TEMPLATE_VERSION_NAME:
+                    template_sg_version_ids[template['name']] = version['id']
+                    break
 
-    if 'next' in response_json['_metadata']:
-        params['page_token'] = re.search(r'page_token=([^&]+)', response_json['_metadata']['next']).group(1)
-        continue
-    else:
-        break
-print(f'Retreived {count} templates from SendGrid.')
+        if 'next' in response_json['_metadata']:
+            params['page_token'] = re.search(r'page_token=([^&]+)', response_json['_metadata']['next']).group(1)
+            continue
+        else:
+            break
+    print(f'Retreived {count} templates from SendGrid.')
+except Exception as e:
+    print(f'Could not reach SendGrid, running in offline mode: {e}')
+    offline = True
 
 
 # Process MJML files
-for file_mjml in (root / 'src').glob('*.mjml'):
-    print(f'Processing {file_mjml.stem}...')
+for file_mjml in (root / 'src').glob('**/*.mjml'):
+    print(f'Processing {file_mjml}...')
 
-    os.makedirs(output_dir, exist_ok=True)
-    output_file = output_dir / file_mjml.with_suffix('.html')
+    relative_path = file_mjml.relative_to(root / 'src')
+    output_file = output_dir / relative_path.with_suffix('.html')
+    os.makedirs(output_file.parent, exist_ok=True)
 
     # Compile MJML to HTML
     try:
-        result = subprocess.run(['mjml', file_mjml, '-o', output_file, '--config.minify', 'true'], capture_output=True, text=True)
-        print(result)
+        result = subprocess.run([mjml_cmd, file_mjml, '-o', output_file, '--config.minify', 'true'], capture_output=True, text=True)
+        if result.returncode != 0:
+            print(f'Error compiling {file_mjml.stem}: {result.stderr}')
+            continue
     except Exception as e:
         print(f'Error running mjml: {e}')
+        continue
 
     # Conditionally patch SendGrid templates
-    output_hash[file_mjml.stem] = hash_file(output_file)
+    template_key = relative_path.with_suffix('').as_posix()
+    output_hash[template_key] = hash_file(output_file)
 
-    if file_mjml.stem in output_cache and output_hash[file_mjml.stem] == output_cache[file_mjml.stem]:
-        print(f'No html changes detected for {file_mjml.stem}, skipping...')
+    if offline:
+        continue
+
+    if template_key in output_cache and output_hash[template_key] == output_cache[template_key]:
+        print(f'No html changes detected for {template_key}, skipping...')
         continue
     else:
         # Update SendGrid template
@@ -123,7 +137,7 @@ for file_mjml in (root / 'src').glob('*.mjml'):
 
 
 # Source cache writing
-with open('output_cache.json', 'w') as f:
+with open(root / 'output_cache.json', 'w') as f:
     try:
         json.dump(output_hash, f, indent=2)
     except Exception as e:
