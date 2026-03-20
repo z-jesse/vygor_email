@@ -16,19 +16,27 @@
     />
     <mj-button 
         background-color="#CCC395"
-        border-radius="0"
+        border-radius="999px"
         color="#222222"
-        font-size="18px"
+        font-size="16px"
         font-weight="bold"
+        letter-spacing="0.5px"
+
     />
     <mj-class name="header" 
         font-size="36px"
         font-weight="bold"
     />
-    <mj-class name="paragraph" 
+    <mj-class name="paragraph"
         font-size="18px"
         font-weight="regular"
-        line-height="1.4"
+        line-height="1.5"
+    />
+    <mj-class name="paragraph_v2"
+        color="#222222"
+        font-size="16px"
+        font-weight="regular"
+        line-height="1.5"
     />
     <mj-class name="emoji" 
         width="500px"
