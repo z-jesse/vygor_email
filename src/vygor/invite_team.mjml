@@ -1,0 +1,30 @@
+<mjml>
+    <mj-head>
+        <mj-include path="../../_styles.mjml" />
+    </mj-head>
+    <mj-body background-color="transparent">
+        <mj-wrapper background-color="transparent">
+            <mj-include path="../../components/header_vygor.mjml" />
+
+            <mj-section>
+                <mj-column>
+                    <mj-text mj-class="paragraph_v2" align="left">
+                        Hello,</br></br>
+                        <span style="font-weight: bold;">{{studio_name}}</span> has invited you to join their team on the Vygor platform. Manage your studio all on Vygor.
+                    </mj-text>
+                    <mj-button href="{{invite_link}}" align="left">
+                        Join the team
+                    </mj-button>
+                    <mj-text mj-class="paragraph_v2" align="left">
+                        </br>
+                        Thanks,</br>
+                        The Vygor Team
+                    </mj-text>
+                </mj-column>
+            </mj-section>
+
+            <mj-include path="../../components/footer_vygor.mjml" />
+
+        </mj-wrapper>
+    </mj-body>
+</mjml>
