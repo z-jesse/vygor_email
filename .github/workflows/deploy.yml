@@ -47,6 +47,7 @@ jobs:
 
     - name: Save output cache
       uses: actions/cache/save@v4
+      continue-on-error: true
       with:
         path: output_cache.json
         key: output-cache-${{ hashFiles('output_cache.json') }}
