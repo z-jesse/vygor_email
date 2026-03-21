@@ -11,6 +11,11 @@ output_cache.json
 # Ignore node_modules
 node_modules/
 
+# Ignore editor/AI tool configs
+.claude/
+.cursor/
+.vscode/
+
 # Optional: Python-related ignores
 __pycache__/
 *.pyc
