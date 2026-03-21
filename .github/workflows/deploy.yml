@@ -34,20 +34,19 @@ jobs:
     - run: npm install -g mjml
 
     - name: Restore output cache
-      uses: actions/cache@v4
+      uses: actions/cache/restore@v4
       with:
         path: output_cache.json
-        key: output-cache-${{ hashFiles('output_cache.json') }}
-        restore-keys: |
-            output-cache-
+        key: output-cache-placeholder
+        restore-keys: output-cache-
 
     - name: Run deployment script
       env:
         SENDGRID_API_KEY: ${{ secrets.SENDGRID_API_KEY }}
       run: python deploy.py
 
-    - name: Update output cache
-      uses: actions/cache@v4
+    - name: Save output cache
+      uses: actions/cache/save@v4
       with:
         path: output_cache.json
         key: output-cache-${{ hashFiles('output_cache.json') }}
