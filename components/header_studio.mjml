@@ -1,0 +1,5 @@
+<mj-section>
+    <mj-column>
+        <mj-image alt="{{studio_name}}" align="left" width="200px" href="https://vygorai.com" src="https://res.cloudinary.com/drihq534t/image/upload/v1774333879/wildthing_wmwke3.png"  />
+    </mj-column>
+</mj-section>

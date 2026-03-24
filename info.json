@@ -1,0 +1,48 @@
+{
+    "studio": {
+        "name": "Wild Thing Yoga",
+        "email": "studio@wildthingyoga.com",
+        "phone": "555-123-4567",
+        "website": "www.wildthingyoga.com",
+        "address": {
+            "street": "123 Main St",
+            "city": "Anytown",
+            "state": "CA",
+            "zip": "12345",
+            "country": "USA"
+        },
+        "banner_image": "https://res.cloudinary.com/drihq534t/image/upload/v1763690108/emoji_sad_ik6gb8.png",
+        "logo_image": "https://res.cloudinary.com/drihq534t/image/upload/v1763690108/emoji_sad_ik6gb8.png"
+    },
+    "booking": {
+        "date": "2024-07-01",
+        "time": "10:00 AM",
+        "class_name": "Morning Flow",
+        "instructor": {
+            "first": "Jane",
+            "last": "Doe",
+            "image": "https://res.cloudinary.com/drihq534t/image/upload/v1763690108/emoji_sad_ik6gb8.png"
+        },
+        "location": "123 Main St, Anytown, CA 12345",
+        "location2": "Studio A",
+        "address": {
+            "street": "123 Main St",
+            "city": "Anytown",
+            "state": "CA",
+            "zip": "12345",
+            "country": "USA"
+        },
+        "image": "https://res.cloudinary.com/drihq534t/image/upload/v1763690108/emoji_sad_ik6gb8.png",
+        "link": "https://www.wildthingyoga.com/classes/morning-flow"
+
+    },
+    "customer": {
+        "first_name": "John",
+        "last_name": "Smith"
+    },
+    "socials": {
+        "facebook": "https://www.facebook.com/wildthingyoga",
+        "instagram": "https://www.instagram.com/wildthingyoga",
+        "twitter": "https://www.twitter.com/wildthingyoga"
+    }
+}

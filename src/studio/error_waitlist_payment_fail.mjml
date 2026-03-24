@@ -1,0 +1,30 @@
+<mjml>
+    <mj-head>
+        <mj-include path="../../_styles.mjml" />
+    </mj-head>
+    <mj-body>
+        <mj-wrapper>
+            <mj-include path="../../components/header_studio.mjml" />
+
+            <mj-section>
+                <mj-column>
+                    <mj-text mj-class="paragraph_v2" align="left">
+                        Hi {{first_name}},<br><br>
+                        It seems like there was an issue processing your payment for the waitlist. As a result, you have been removed from the waitlist. Please try joining the waitlist again or contact support for assistance.
+                    </mj-text>
+                    <mj-button href="https://vygorai.com/login" align="left">
+                        Manage payment methods
+                    </mj-button>
+                    <mj-text mj-class="paragraph_v2" align="left">
+                        <br>
+                        Thanks,<br>
+                        {{studio_name}}
+                    </mj-text>
+                </mj-column>
+            </mj-section>
+
+            <mj-include path="../../components/footer_studio.mjml" />
+
+        </mj-wrapper>
+    </mj-body>
+</mjml>

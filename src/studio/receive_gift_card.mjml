@@ -1,11 +1,10 @@
 <mjml>
     <mj-head>
-        <mj-include path="../_styles.mjml" />
+        <mj-include path="../../_styles.mjml" />
     </mj-head>
     <mj-body>
         <mj-wrapper>
-
-            <mj-include path="../components/_header.mjml" />
+            <mj-include path="../../components/header_studio.mjml" />
 
             <mj-section>
                 <mj-column>
@@ -25,13 +24,13 @@
                         {{custom_message}}
                     </mj-text>
                     <mj-spacer height="32px" />
-                    <mj-button href="{{reset_link}}">
+                    <mj-button href="https://vygorai.com/login" align="center">
                         Explore Classes
                     </mj-button>
                 </mj-column>
             </mj-section>
 
-            <mj-include path="../components/_footer.mjml" />
+            <mj-include path="../../components/footer_studio.mjml" />
 
         </mj-wrapper>
     </mj-body>

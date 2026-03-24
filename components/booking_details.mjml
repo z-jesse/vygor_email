@@ -1,0 +1,34 @@
+<mj-section padding="0px">
+    <mj-column>
+        <mj-image mj-class="main_image" src="{{image_link}}" alt="Hero Image" />
+    </mj-column>
+</mj-section>
+
+<mj-section padding="0px">
+    <mj-group>
+        <mj-column width="78%">
+            <mj-text mj-class="header" align="left">
+                {{class_name}}<br>
+                w/ {{teacher_first_name}}
+            </mj-text>
+        </mj-column>
+        <mj-column width="22%">
+            <mj-image mj-class="profile_image" align="right" src="{{teacher_img_url}}" />
+        </mj-column>
+    </mj-group>
+</mj-section>
+
+<mj-section padding-top="0px">
+    <mj-column>
+        <mj-divider />
+        <mj-text mj-class="paragraph" align="left">
+            {{date}}<br>
+            {{time}}<br>
+            {{location}}
+        </mj-text>
+        <mj-divider />
+        <mj-text mj-class="paragraph" align="left">
+            {{class_description}}
+        </mj-text>
+    </mj-column>
+</mj-section>

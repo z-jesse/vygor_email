@@ -1,6 +1,6 @@
 <mj-section>
     <mj-column>
-        <mj-divider border-width="1px" border-color="#474747"/>
+        <mj-divider />
 
         <mj-image align="left" width="57px" src="https://res.cloudinary.com/drihq534t/image/upload/v1773929903/logo_vygor_gray_binj6j.png" />
         

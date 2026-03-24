@@ -2,22 +2,22 @@
     <mj-head>
         <mj-include path="../../_styles.mjml" />
     </mj-head>
-    <mj-body background-color="transparent">
-        <mj-wrapper background-color="transparent">
+    <mj-body>
+        <mj-wrapper>
             <mj-include path="../../components/header_vygor.mjml" />
 
              <mj-section>
                 <mj-column>
                     <mj-text mj-class="paragraph_v2" align="left">
-                        Hello,</br></br>
+                        Hello,<br><br>
                         Here is your verification code.
                     </mj-text>
                     <mj-text mj-class="paragraph_v2" align="left" font-size="24px" font-weight="bold">
                         {{verification_code}}
                     </mj-text>
                     <mj-text mj-class="paragraph_v2" align="left">
-                        This code will expire in 30 minutes. If this wasn’t you, simply ignore this email.</br></br>
-                        Thanks,</br>
+                        This code will expire in 30 minutes. If this wasn’t you, simply ignore this email.<br><br>
+                        Thanks,<br>
                         The Vygor Team
                     </mj-text>
                 </mj-column>

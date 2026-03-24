@@ -2,23 +2,23 @@
     <mj-head>
         <mj-include path="../../_styles.mjml" />
     </mj-head>
-    <mj-body background-color="transparent">
-        <mj-wrapper background-color="transparent">
+    <mj-body>
+        <mj-wrapper>
             <mj-include path="../../components/header_vygor.mjml" />
 
             <mj-section>
                 <mj-column>
                     <mj-text mj-class="paragraph_v2" align="left">
-                        Hello,</br></br>
-                        We received a request to reset your password.</br></br>
+                        Hi {{first_name}},<br><br>
+                        We received a request to reset your password.<br><br>
                         If this wasn’t you, simply ignore this email.
                     </mj-text>
                     <mj-button href="{{reset_link}}" align="left">
                         Reset password
                     </mj-button>
                     <mj-text mj-class="paragraph_v2" align="left">
-                        </br>
-                        Thanks,</br>
+                        <br>
+                        Thanks,<br>
                         The Vygor Team
                     </mj-text>
                 </mj-column>

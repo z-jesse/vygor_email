@@ -1,41 +1,25 @@
 <mjml>
     <mj-head>
-        <mj-include path="../_styles.mjml" />
-
-        <mj-attributes>
-            <mj-class name="details" 
-                align="left"
-                color="#222222"
-                font-size="16px"
-            />
-            <mj-class name="details_secondary_section" 
-                text-align="left"
-                padding="4px 0"
-            />
-            <mj-class name="details_icon_column" 
-                vertical-align="middle"
-                width="80px"
-                padding="0 16px 0 40px"
-            />
-        </mj-attributes>
+        <mj-include path="../../_styles.mjml" />
     </mj-head>
     <mj-body>
         <mj-wrapper>
+            <mj-include path="../../components/header_studio.mjml" />
 
-            <mj-include path="../components/_header.mjml" />
-
-            <mj-section>
+            <mj-section padding-bottom="0px">
                 <mj-column>
-                    <mj-text mj-class="header">
-                        Payment Confirmation
+                    <mj-text mj-class="header" align="left">
+                        There was an issue with your payment
                     </mj-text>
-                    <mj-image src="https://res.cloudinary.com/drihq534t/image/upload/v1747530597/emoji_receipt_x9k4mi.png" alt="Emoji Bags" mj-class="emoji" />
+                    <mj-text mj-class="paragraph" align="left">
+                        We're sorry, but we could not process your payment. Common issues may include missing payment information or card expiry. Please update your payment information, and we'll try again the next day.
+                    </mj-text>
                 </mj-column>
             </mj-section>
 
             <mj-section>
                 <mj-column>
-                    <mj-table mj-class="paragraph" color="#FFFFFF">
+                    <mj-table mj-class="paragraph">
                         <mj-raw>
                             {{#each item_list}}
                         </mj-raw> 
@@ -52,9 +36,9 @@
                         </mj-raw>
                     </mj-table>
 
-                    <mj-divider border-width="1px" border-color="#474747"/>
+                    <mj-divider />
 
-                    <mj-table mj-class="paragraph" color="#FFFFFF">
+                    <mj-table mj-class="paragraph">
                         <tr>
                             <td>
                                 <h3 style="text-align: left">Total</h3>
@@ -67,8 +51,7 @@
                 </mj-column>
             </mj-section>
 
-            <mj-include path="../components/_footer.mjml" />
-
+            <mj-include path="../../components/footer_studio.mjml" />
         </mj-wrapper>
     </mj-body>
 </mjml>
