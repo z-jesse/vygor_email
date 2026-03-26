@@ -8,26 +8,24 @@
 
             <mj-section>
                 <mj-column>
-                    <mj-text mj-class="header">
-                        Sorry to see you go!
+                    <mj-text mj-class="paragraph_v2" align="left">
+                        Hi {{first_name}},<br><br>
+                        This is a confirmation that your {{membership_name}} has been successfully canceled. Your membership access will end on {{membership_end_date}}.<br><br>
+                        Even though your membership is ending, we'd love to see you back in the future! If your schedule clears up or your goals change, you can always discover new experiences and offerings below.
                     </mj-text>
-                    <mj-image src="https://res.cloudinary.com/drihq534t/image/upload/v1746592584/emoji_wave_abmlxa.png" alt="Salute Emoji" mj-class="emoji" />
-                    <mj-text mj-class="header">
-                        Your {{membership_name}} has been canceled.
+                    <mj-button href="https://vygorai.com/login" align="left">
+                        Discover
+                    </mj-button>
+                    <mj-text mj-class="paragraph_v2" align="left">
+                        <br>
+                        Thanks,<br>
+                        {{studio_name}}
                     </mj-text>
                 </mj-column>
             </mj-section>
 
-            <mj-section>
-                <mj-column>
-                    <mj-text mj-class="paragraph">
-                        Hi {{first_name}}. This is a cancellation confirmation for your {{membership_name}} at {{studio_name}}. Your membership access will end on {{membership_end_date}}. If this was a mistake, you can <a href="{{resubscribe_link}}" target="_blank" style="color: #CCC395;">resubscribe here</a> or contact {{studio_name}}.
-                    </mj-text>
-                </mj-column>
-            </mj-section>
 
             <mj-include path="../../components/footer_studio.mjml" />
-
         </mj-wrapper>
     </mj-body>
 </mjml>

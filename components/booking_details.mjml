@@ -1,6 +1,6 @@
 <mj-section padding="0px">
     <mj-column>
-        <mj-image mj-class="main_image" src="{{image_link}}" alt="Hero Image" />
+        <mj-image mj-class="main_image" src="{{image_link}}" alt="" />
     </mj-column>
 </mj-section>
 
@@ -13,7 +13,7 @@
             </mj-text>
         </mj-column>
         <mj-column width="22%">
-            <mj-image mj-class="profile_image" align="right" src="{{teacher_img_url}}" />
+            <mj-image mj-class="profile_image" align="right" src="{{teacher_img_url}}" alt="" />
         </mj-column>
     </mj-group>
 </mj-section>

@@ -24,7 +24,6 @@
             </mj-section>
 
             <mj-include path="../../components/footer_studio.mjml" />
-
         </mj-wrapper>
     </mj-body>
 </mjml>
