@@ -8,14 +8,14 @@
 
             <mj-section>
                 <mj-column>
-                    <mj-text mj-class="paragraph_v2" align="left">
+                    <mj-text mj-class="p2" align="left">
                         Hi {{first_name}},<br><br>
                         Please take a moment to review and complete our waiver.
                     </mj-text>
                     <mj-button href="{{waiver_link}}" align="left">
                         Complete waiver
                     </mj-button>
-                    <mj-text mj-class="paragraph_v2" align="left">
+                    <mj-text mj-class="p2" align="left">
                         <br>
                         Thanks,<br>
                         {{studio_name}}

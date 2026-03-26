@@ -8,7 +8,7 @@
 
             <mj-section>
                 <mj-column>
-                    <mj-text mj-class="paragraph_v2" align="left">
+                    <mj-text mj-class="p2" align="left">
                         Hi {{first_name}},<br><br>
                         This is a confirmation that your <strong>{{membership_name}}</strong> has been successfully canceled. Your membership access will end on <strong>{{membership_end_date}}</strong>.<br><br>
                         Even though your membership is ending, we'd love to see you back in the future! If your schedule clears up or your goals change, you can always discover new experiences and offerings below.
@@ -16,7 +16,7 @@
                     <mj-button href="https://vygorai.com/login" align="left">
                         Discover
                     </mj-button>
-                    <mj-text mj-class="paragraph_v2" align="left">
+                    <mj-text mj-class="p2" align="left">
                         <br>
                         Thanks,<br>
                         {{studio_name}}

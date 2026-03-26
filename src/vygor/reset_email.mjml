@@ -8,7 +8,7 @@
 
             <mj-section>
                 <mj-column>
-                    <mj-text mj-class="paragraph_v2" align="left">
+                    <mj-text mj-class="p2" align="left">
                         Hi {{first_name}},<br><br>
                         We received a request to reset your password.<br><br>
                         If this wasn’t you, simply ignore this email.
@@ -16,7 +16,7 @@
                     <mj-button href="{{reset_link}}" align="left">
                         Reset password
                     </mj-button>
-                    <mj-text mj-class="paragraph_v2" align="left">
+                    <mj-text mj-class="p2" align="left">
                         <br>
                         Thanks,<br>
                         The Vygor Team

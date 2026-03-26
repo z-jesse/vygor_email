@@ -8,14 +8,14 @@
 
              <mj-section>
                 <mj-column>
-                    <mj-text mj-class="paragraph_v2" align="left">
+                    <mj-text mj-class="p2" align="left">
                         Hello,<br><br>
                         Here is your verification code.
                     </mj-text>
-                    <mj-text mj-class="paragraph_v2" align="left" font-size="24px" font-weight="bold">
+                    <mj-text mj-class="p2" align="left" font-size="24px" font-weight="bold">
                         {{verification_code}}
                     </mj-text>
-                    <mj-text mj-class="paragraph_v2" align="left">
+                    <mj-text mj-class="p2" align="left">
                         This code will expire in 30 minutes. If this wasn’t you, simply ignore this email.<br><br>
                         Thanks,<br>
                         The Vygor Team
