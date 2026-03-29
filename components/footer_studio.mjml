@@ -3,7 +3,7 @@
         <mj-divider />
 
         <mj-text align="left" font-size="20px" font-weight="bold" color="#A8A8A8">
-            Wild Thing
+            {{studio_name}}
         </mj-text>
         
         <mj-text font-size="14px" color="#222222" align="left" line-height="1.5">
@@ -22,7 +22,7 @@
             </a>
             &nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;
             <a 
-                href="mailto:brett@wildthingyoga.com" 
+                href="mailto:{{studio_email}}" 
                 style="color: inherit !important; text-decoration: none;"
             >
                 Contact Us
@@ -30,7 +30,7 @@
         </mj-text>
 
         <mj-text font-size="14px" color="#A8A8A8" align="left" line-height="1.5">
-            Wild Thing, 162 NW 73rd St, Miami, Florida, USA
+            {{studio_name}}, {{address}}
         </mj-text>
 
         <mj-text align="center">

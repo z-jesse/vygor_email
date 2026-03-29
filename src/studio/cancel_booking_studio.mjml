@@ -1,0 +1,25 @@
+<mjml>
+    <mj-head>
+        <mj-include path="../../_styles.mjml" />
+    </mj-head>
+    <mj-body>
+        <mj-wrapper>
+            <mj-include path="../../components/header_studio.mjml" />
+
+            <mj-section padding-bottom="0px">
+                <mj-column>
+                    <mj-text mj-class="header" align="left">
+                        Class canceled by the studio
+                    </mj-text>
+                    <mj-text mj-class="paragraph" align="left">
+                        We're sorry, {{first_name}} — the studio has canceled this class. Any charges have been refunded to your account.
+                    </mj-text>
+                </mj-column>
+            </mj-section>
+
+            <mj-include path="../../components/booking_details.mjml" />
+
+            <mj-include path="../../components/footer_studio.mjml" />
+        </mj-wrapper>
+    </mj-body>
+</mjml>
