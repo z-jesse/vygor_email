@@ -8,10 +8,10 @@
 
             <mj-section padding-bottom="0px">
                 <mj-column>
-                    <mj-text mj-class="header" align="left">
+                    <mj-text mj-class="h1" align="left">
                         Your spot is reserved
                     </mj-text>
-                    <mj-text mj-class="paragraph" align="left">
+                    <mj-text mj-class="p1" align="left">
                         We can't wait to see you, {{first_name}}!
                     </mj-text>
                 </mj-column>

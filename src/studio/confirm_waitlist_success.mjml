@@ -8,10 +8,10 @@
 
             <mj-section padding-bottom="0px">
                 <mj-column>
-                    <mj-text mj-class="header" align="left">
+                    <mj-text mj-class="h1" align="left">
                         You're officially in!
                     </mj-text>
-                    <mj-text mj-class="paragraph" align="left">
+                    <mj-text mj-class="p1" align="left">
                         Hi, {{first_name}}! A spot has opened up and your reservation is confirmed. We can't wait to see you!
                     </mj-text>
                 </mj-column>

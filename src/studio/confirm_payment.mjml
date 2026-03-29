@@ -8,10 +8,10 @@
 
             <mj-section padding-bottom="0px">
                 <mj-column>
-                    <mj-text mj-class="header" align="left">
+                    <mj-text mj-class="h1" align="left">
                         Payment confirmation
                     </mj-text>
-                    <mj-text mj-class="paragraph" align="left">
+                    <mj-text mj-class="p1" align="left">
                         Thanks for your purchase! We hope to see you soon!
                     </mj-text>
                 </mj-column>
@@ -19,7 +19,7 @@
 
             <mj-section>
                 <mj-column>
-                    <mj-table mj-class="paragraph">
+                    <mj-table mj-class="p1">
                         <mj-raw>
                             {{#each item_list}}
                         </mj-raw> 
@@ -38,7 +38,7 @@
 
                     <mj-divider />
 
-                    <mj-table mj-class="paragraph">
+                    <mj-table mj-class="p1">
                         <tr>
                             <td>
                                 <h3 style="text-align: left">Total</h3>

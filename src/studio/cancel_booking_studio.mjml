@@ -8,10 +8,10 @@
 
             <mj-section padding-bottom="0px">
                 <mj-column>
-                    <mj-text mj-class="header" align="left">
+                    <mj-text mj-class="h1" align="left">
                         Class canceled by the studio
                     </mj-text>
-                    <mj-text mj-class="paragraph" align="left">
+                    <mj-text mj-class="p1" align="left">
                         We're sorry, {{first_name}} — the studio has canceled this class. Any charges have been refunded to your account.
                     </mj-text>
                 </mj-column>

@@ -7,7 +7,7 @@
 <mj-section padding="0px">
     <mj-group>
         <mj-column width="78%">
-            <mj-text mj-class="header" align="left">
+            <mj-text mj-class="h1" align="left">
                 {{class_name}}<br>
                 w/ {{teacher_first_name}}
             </mj-text>
@@ -21,13 +21,13 @@
 <mj-section padding-top="0px">
     <mj-column>
         <mj-divider />
-        <mj-text mj-class="paragraph" align="left">
+        <mj-text mj-class="p1" align="left">
             {{date}}<br>
             {{time}}<br>
             {{location}}
         </mj-text>
         <mj-divider />
-        <mj-text mj-class="paragraph" align="left">
+        <mj-text mj-class="p2" align="left">
             {{class_description}}
         </mj-text>
     </mj-column>

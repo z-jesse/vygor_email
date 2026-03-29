@@ -4,10 +4,6 @@
     <mj-all 
         font-family="Figtree, Helvetica, Arial, sans-serif" 
     />
-    <mj-text 
-        color="black"
-        align="center"
-    />
     <mj-button 
         background-color="#CCC395"
         border-radius="999px"
@@ -18,14 +14,16 @@
 
     />
     <mj-divider 
-        border-width="1px"
         border-color="#222222"
+        border-width="1px"
     />
-    <mj-class name="header" 
-        font-size="36px"
+    <mj-class name="h1"
+        color="#222222"
+        font-size="32px"
         font-weight="bold"
     />
-    <mj-class name="paragraph"
+    <mj-class name="p1"
+        color="#222222"
         font-size="18px"
         font-weight="regular"
         line-height="1.5"

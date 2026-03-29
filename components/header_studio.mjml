@@ -4,7 +4,7 @@
             <mj-image mj-class="profile_image" align="left" src="{{image_url}}" alt="" />
         </mj-column>
         <mj-column width="78%">
-            <mj-text mj-class="paragraph" font-weight="bold" align="left">
+            <mj-text mj-class="p1" font-weight="bold" align="left">
                 {{studio_name}}
             </mj-text>
         </mj-column>

@@ -25,11 +25,11 @@
 
             <mj-section>
                 <mj-column>
-                    <mj-text mj-class="header">
+                    <mj-text mj-class="h1">
                         You're officially in.
                     </mj-text>
                     <mj-image src="https://res.cloudinary.com/drihq534t/image/upload/v1746592584/emoji_smile_wyeiqj.png" alt="Hero Image" mj-class="emoji" />
-                    <mj-text mj-class="header">
+                    <mj-text mj-class="h1">
                         Your membership starts now!
                     </mj-text>
                 </mj-column>
@@ -37,7 +37,7 @@
 
             <mj-section>
                 <mj-column>
-                    <mj-text mj-class="paragraph">
+                    <mj-text mj-class="p1">
                         Hi {{first_name}}. This is a membership confirmation for the details below. A separate payment confirmation will be sent. You may edit your membership details on <a href="https://www.vygorai.com/login" target="_blank" style="color: #CCC395;">VygorAI</a> or by contacting {{studio_name}}.
                     </mj-text>
                 </mj-column>
@@ -80,7 +80,7 @@
 
             <mj-section>
                 <mj-column>
-                    <mj-text mj-class="paragraph">
+                    <mj-text mj-class="p1">
                         {{membership_description}}
                     </mj-text>
                 </mj-column>

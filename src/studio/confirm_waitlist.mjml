@@ -8,10 +8,10 @@
 
             <mj-section padding-bottom="0px">
                 <mj-column>
-                    <mj-text mj-class="header" align="left">
+                    <mj-text mj-class="h1" align="left">
                         You're on the waitlist
                     </mj-text>
-                    <mj-text mj-class="paragraph" align="left">
+                    <mj-text mj-class="p1" align="left">
                         We'll notify you the moment a spot opens up!
                     </mj-text>
                 </mj-column>
