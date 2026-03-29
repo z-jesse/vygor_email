@@ -1,5 +1,12 @@
-<mj-section>
-    <mj-column>
-        <mj-image alt="{{studio_name}}" align="left" width="200px" href="https://vygorai.com" src="https://res.cloudinary.com/drihq534t/image/upload/v1774333879/wildthing_wmwke3.png"  />
-    </mj-column>
+<mj-section padding-bottom="0px">
+    <mj-group>
+        <mj-column width="22%">
+            <mj-image mj-class="profile_image" align="left" src="{{image_url}}" alt="" />
+        </mj-column>
+        <mj-column width="78%">
+            <mj-text mj-class="paragraph" font-weight="bold" align="left">
+                {{studio_name}}
+            </mj-text>
+        </mj-column>
+    </mj-group>
 </mj-section>
