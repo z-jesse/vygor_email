@@ -1,9 +1,9 @@
 <mj-section padding-bottom="0px">
     <mj-group>
-        <mj-column width="22%">
-            <mj-image mj-class="profile_image" align="left" src="{{image_url}}" alt="" />
+        <mj-column width="81px" vertical-align="middle">
+            <mj-image mj-class="profile_image" align="left" padding-right="0" src="{{logo_image}}" alt="" />
         </mj-column>
-        <mj-column width="78%">
+        <mj-column padding-left="8px" vertical-align="middle">
             <mj-text mj-class="p1" font-weight="bold" align="left">
                 {{studio_name}}
             </mj-text>
