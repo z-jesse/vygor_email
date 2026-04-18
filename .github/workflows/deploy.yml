@@ -34,7 +34,7 @@ jobs:
     - run: echo "$PWD/node_modules/.bin" >> $GITHUB_PATH
 
     - name: Restore output cache
-      uses: actions/cache/restore@v4
+      uses: actions/cache/restore@v5
       with:
         path: output_cache.json
         key: output-cache-placeholder
@@ -46,7 +46,7 @@ jobs:
       run: python deploy.py
 
     - name: Save output cache
-      uses: actions/cache/save@v4
+      uses: actions/cache/save@v5
       continue-on-error: true
       with:
         path: output_cache.json
