@@ -10,7 +10,7 @@
                 <mj-column>
                     <mj-text mj-class="p2" align="left">
                         Hello,<br><br>
-                        <strong>{{studio_name}}</strong> has invited you to join their team on the Vygor platform. Manage your studio all on Vygor.
+                        <b>{{studio_name}}</b> has invited you to join their team on the Vygor platform. Manage your studio all on Vygor.
                     </mj-text>
                     <mj-button href="{{invite_link}}" align="left">
                         Join the team
