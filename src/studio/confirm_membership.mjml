@@ -1,93 +1,37 @@
 <mjml>
     <mj-head>
         <mj-include path="../../_styles.mjml" />
-
-        <mj-attributes>
-            <mj-class name="details" 
-                align="left"
-                color="#222222"
-                font-size="16px"
-            />
-            <mj-class name="details_secondary_section" 
-                text-align="left"
-                padding="4px 0"
-            />
-            <mj-class name="details_icon_column" 
-                vertical-align="middle"
-                width="80px"
-                padding="0 16px 0 40px"
-            />
-        </mj-attributes>
     </mj-head>
     <mj-body>
         <mj-wrapper>
             <mj-include path="../../components/header_studio.mjml" />
-
-            <mj-section>
-                <mj-column>
-                    <mj-text mj-class="h1">
-                        You're officially in.
-                    </mj-text>
-                    <mj-image src="https://res.cloudinary.com/drihq534t/image/upload/v1746592584/emoji_smile_wyeiqj.png" alt="Hero Image" mj-class="emoji" />
-                    <mj-text mj-class="h1">
-                        Your membership starts now!
-                    </mj-text>
-                </mj-column>
-            </mj-section>
-
-            <mj-section>
-                <mj-column>
-                    <mj-text mj-class="p1">
-                        Hi {{first_name}}. This is a membership confirmation for the details below. A separate payment confirmation will be sent. You may edit your membership details on <a href="https://www.vygorai.com/login" target="_blank" style="color: #CCC395;">VygorAI</a> or by contacting {{studio_name}}.
-                    </mj-text>
-                </mj-column>
-            </mj-section>
-
-        </mj-wrapper>
-
-        <mj-wrapper background-color="#CCC395">
             
-            <mj-section padding="0">
+            <mj-section>
                 <mj-column>
-                    <mj-text mj-class="details" font-size="28px" font-weight="bold">
+                    <mj-text mj-class="p2" align="left">
+                        Hi {{first_name}},<br><br>
+                        Thanks for becoming a member! A separate payment confirmation will be sent. You can view your membership details and manage your account below.
+                    </mj-text>
+                    <mj-button href="https://vygorai.com/login" align="left">
+                        Manage account
+                    </mj-button>
+                    
+                </mj-column>
+            </mj-section>
+
+            <mj-section>
+                <mj-column>
+                    <mj-divider />
+                    <mj-text mj-class="h1" align="left">
                         {{membership_name}}
                     </mj-text>
-
-                    <mj-table padding-left="40px">
-                        <tr>
-                            <td width="40px">
-                                <img src="https://res.cloudinary.com/drihq534t/image/upload/v1746615346/icon_calendar_dwt1z1.png" alt="Calendar" style="display: block;" />
-                            </td>
-                            <td>
-                                <p style="font-size: 16px; line-height: 0.8;">Renews on {{renewal_date}}</p>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td width="40px">
-                                <img src="https://res.cloudinary.com/drihq534t/image/upload/v1746617636/icon_location_dpf5ms.png" alt="Pin" style="display: block;" />
-                            </td>
-                            <td>
-                                <p style="font-size: 16px; line-height: 0.8;">{{studio_name}}</p>
-                            </td>
-                        </tr>
-                    </mj-table>
-                </mj-column>
-            </mj-section>
-
-        </mj-wrapper>
-
-        <mj-wrapper>
-
-            <mj-section>
-                <mj-column>
-                    <mj-text mj-class="p1">
-                        {{membership_description}}
+                    <mj-text mj-class="p2" align="left">
+                        {{{membership_description}}}
                     </mj-text>
                 </mj-column>
             </mj-section>
 
             <mj-include path="../../components/footer_studio.mjml" />
-
         </mj-wrapper>
     </mj-body>
 </mjml>
