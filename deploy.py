@@ -7,11 +7,13 @@ from sendgrid import SendGridAPIClient
 from pathlib import Path
 
 
-def hash_file(filepath):
+def hash_content(html_path, subject):
     hasher = hashlib.sha256()
-    with open(filepath, 'rb') as f:
+    with open(html_path, 'rb') as f:
         for chunk in iter(lambda: f.read(8192), b''):
             hasher.update(chunk)
+    hasher.update(b'\x00')
+    hasher.update(subject.encode('utf-8'))
     return hasher.hexdigest()
 
 
@@ -32,6 +34,14 @@ try:
 except Exception as e:
     print(f'Error reading source cache: {e}')
     output_cache = {}
+
+# Subject line loading
+try:
+    with open(root / 'subject.json', 'r') as f:
+        subjects = json.load(f)
+except Exception as e:
+    print(f'Error reading subject.json: {e}')
+    subjects = {}
 
 
 sg = SendGridAPIClient(os.environ.get('SENDGRID_API_KEY'))
@@ -86,13 +96,16 @@ for file_mjml in (root / 'src').glob('**/*.mjml'):
 
     # Conditionally patch SendGrid templates
     template_key = relative_path.with_suffix('').as_posix()
-    output_hash[template_key] = hash_file(output_file)
+    if file_mjml.stem not in subjects:
+        print(f'Warning: no subject defined in subject.json for {file_mjml.stem}')
+    subject = subjects.get(file_mjml.stem, '')
+    output_hash[template_key] = hash_content(output_file, subject)
 
     if offline:
         continue
 
     if template_key in output_cache and output_hash[template_key] == output_cache[template_key]:
-        print(f'No html changes detected for {template_key}, skipping...')
+        print(f'No changes detected for {template_key}, skipping...')
         continue
     else:
         # Update SendGrid template
@@ -107,6 +120,7 @@ for file_mjml in (root / 'src').glob('**/*.mjml'):
         version_data = {
             "name": TEMPLATE_VERSION_NAME,
             "html_content": html_content,
+            "subject": subject,
             "editor": "code"
         }
 

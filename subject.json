@@ -1,0 +1,21 @@
+{
+  "cancel_booking": "Your booking for {{class_name}} has been cancelled",
+  "cancel_booking_studio": "{{class_name}} has been cancelled",
+  "cancel_membership": "Your {{membership_name}} has been cancelled",
+  "confirm_booking": "You're booked for {{class_name}}",
+  "confirm_booking_change": "Your booking for {{class_name}} has been updated",
+  "confirm_membership": "Welcome to {{membership_name}}",
+  "confirm_payment": "Your payment receipt",
+  "confirm_waitlist": "You're on the waitlist for {{class_name}}",
+  "confirm_waitlist_success": "You're off the waitlist for {{class_name}}",
+  "error_payment": "We couldn't process your payment",
+  "error_upcoming_payment": "Action required: upcoming payment issue",
+  "error_waitlist_payment_fail": "We couldn't process your waitlist payment",
+  "invite_customer": "{{studio_name}} invited you to join",
+  "receive_gift_card": "You've received a gift card from {{studio_name}}",
+  "substitution_request": "Substitution request for {{class_name}}",
+  "waiver": "Please sign your waiver for {{studio_name}}",
+  "invite_team": "{{studio_name}} invited you to join their team on Vygor",
+  "reset_email": "Reset your Vygor password",
+  "verify_email": "Your Vygor verification code"
+}
