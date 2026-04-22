@@ -12,7 +12,7 @@
                         Class canceled by the studio
                     </mj-text>
                     <mj-text mj-class="p1" align="left">
-                        We're sorry, {{first_name}} — the studio has canceled this class. Any charges will be refunded to your account.
+                        We're sorry, {{first_name}} — the studio has canceled this class.
                     </mj-text>
                 </mj-column>
             </mj-section>
