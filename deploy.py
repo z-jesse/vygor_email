@@ -22,7 +22,6 @@ mjml_cmd = 'mjml.cmd' if os.name == 'nt' else 'mjml'
 output_dir = root / 'output'
 TEMPLATE_VERSION_NAME = 'latest'
 
-output_hash = {}
 output_cache = {}
 template_sg_ids = {}
 template_sg_version_ids = {}
@@ -33,7 +32,10 @@ try:
         output_cache = json.load(f)
 except Exception as e:
     print(f'Error reading source cache: {e}')
-    output_cache = {}
+
+# Seed with previous cache so templates we don't push (offline, skipped, or failed)
+# keep their prior hash instead of poisoning the cache.
+output_hash = dict(output_cache)
 
 # Subject line loading
 try:
@@ -99,12 +101,12 @@ for file_mjml in (root / 'src').glob('**/*.mjml'):
     if file_mjml.stem not in subjects:
         print(f'Warning: no subject defined in subject.json for {file_mjml.stem}')
     subject = subjects.get(file_mjml.stem, '')
-    output_hash[template_key] = hash_content(output_file, subject)
+    new_hash = hash_content(output_file, subject)
 
     if offline:
         continue
 
-    if template_key in output_cache and output_hash[template_key] == output_cache[template_key]:
+    if output_cache.get(template_key) == new_hash:
         print(f'No changes detected for {template_key}, skipping...')
         continue
     else:
@@ -148,6 +150,8 @@ for file_mjml in (root / 'src').glob('**/*.mjml'):
             # Create new transactional template version
             response = sg.client.templates._(template_sg_ids[file_mjml.stem]).versions.post(request_body=version_data)
             print(f'Created new SendGrid template version latest with status code {response.status_code}')
+
+        output_hash[template_key] = new_hash
 
 
 # Source cache writing
