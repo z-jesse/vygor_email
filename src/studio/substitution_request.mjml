@@ -10,7 +10,7 @@
                 <mj-column>
                     <mj-text mj-class="p2" align="left">
                         Hi {{first_name}},<br><br>
-                        {{requesting_teacher_name}} has made a substitution request for the following class. Substitutions are assigned on a first come first serve basis and will require admin approval.
+                        {{requesting_teacher_name}} has made a substitution request for {{class_name}}. Requests can be accepted on the substitutions page and are assigned on a first come first serve basis.
                     </mj-text>
                     <mj-text mj-class="p1" align="left">
                         {{class_name}}<br>
@@ -19,7 +19,7 @@
                         {{location}}
                     </mj-text>
                     <mj-button href="{{accept_link}}" align="left">
-                        Manage substitutions
+                        View substitution request
                     </mj-button>
                     <mj-text mj-class="p2" align="left">
                         <br>
