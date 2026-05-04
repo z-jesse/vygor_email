@@ -18,7 +18,7 @@
                         {{time}}<br>
                         {{location}}
                     </mj-text>
-                    <mj-button href="https://vygorai.com/org/{{org_id}}/admin/substitutions" align="left">
+                    <mj-button href="{{accept_link}}" align="left">
                         View substitution request
                     </mj-button>
                     <mj-text mj-class="p2" align="left">
