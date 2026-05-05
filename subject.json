@@ -15,6 +15,7 @@
   "receive_gift_card": "You've received a gift card from {{studio_name}}",
   "substitution_request": "Substitution request for {{class_name}}",
   "substitution_admin_notif": "Substitution pending approval for {{class_name}}",
+  "substitution_approved": "Your substitution request for {{class_name}} has been approved",
   "substitution_reminder": "Reminder: you're substituting {{class_name}} in 3 hours",
   "substitution_success": "A substitute has been found for {{class_name}}",
   "waiver": "Please sign your waiver for {{studio_name}}",
