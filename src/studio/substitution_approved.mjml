@@ -1,0 +1,32 @@
+<mjml>
+    <mj-head>
+        <mj-include path="../../styles.mjml" />
+    </mj-head>
+    <mj-body>
+        <mj-wrapper>
+            <mj-include path="../../components/header_studio.mjml" />
+
+            <mj-section>
+                <mj-column>
+                    <mj-text mj-class="p2" align="left">
+                        Hi {{first_name}},<br><br>
+                        Your substitution for {{class_name}} has been approved.
+                    </mj-text>
+                    <mj-text mj-class="p1" align="left">
+                        {{class_name}}<br>
+                        {{date}}<br>
+                        {{time}}<br>
+                        {{location}}
+                    </mj-text>
+                    <mj-text mj-class="p2" align="left">
+                        <br>
+                        Thanks,<br>
+                        {{studio_name}}
+                    </mj-text>
+                </mj-column>
+            </mj-section>
+
+            <mj-include path="../../components/footer_studio.mjml" />
+        </mj-wrapper>
+    </mj-body>
+</mjml>
