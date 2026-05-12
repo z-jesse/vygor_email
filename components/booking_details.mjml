@@ -28,7 +28,7 @@
         </mj-text>
         <mj-divider />
         <mj-text mj-class="p2" align="left">
-            {{class_description}}
+            {{{class_description}}}
         </mj-text>
         <mj-button href="https://vygorai.com/login" align="left">
             Manage booking
