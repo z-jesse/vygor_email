@@ -6,42 +6,49 @@
         <mj-wrapper>
             <mj-include path="../../components/header_studio.mjml" />
 
-            <mj-section>
+            <mj-section padding-bottom="0px">
                 <mj-column>
-                    <mj-text mj-class="h1">
-                        Your gift card has arrived!
+                    <mj-text mj-class="h1" align="left">
+                        Your gift card is ready
                     </mj-text>
-
-                    <mj-text padding="16px 0">
-                        <div style="background-color: #222222; border-radius: 20px; padding: 36px 32px; max-width: 460px; margin: 0 auto; text-align: left;">
-                            <div style="width: 40px; height: 4px; background-color: #CCC395; border-radius: 2px; margin-bottom: 28px;"></div>
-                            <p style="font-family: Figtree, Helvetica, Arial, sans-serif; color: #CCC395; font-size: 11px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; margin: 0 0 20px 0;">Vygor Studio</p>
-                            <p style="font-family: Figtree, Helvetica, Arial, sans-serif; color: #ffffff; font-size: 72px; font-weight: 800; line-height: 1; margin: 0 0 12px 0;">{{amount}}</p>
-                            <p style="font-family: Figtree, Helvetica, Arial, sans-serif; color: rgba(255,255,255,0.45); font-size: 13px; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; margin: 0;">Gift Card</p>
-                        </div>
-                    </mj-text>
-
-                    <mj-image src="https://res.cloudinary.com/drihq534t/image/upload/v1768270771/emoji_ribbon_w9xird.png" alt="Salute Emoji" mj-class="emoji" />
-                    <mj-text mj-class="h1">
-                        {{code}}
+                    <mj-text mj-class="p1" align="left">
+                        Use it on your next visit to {{studio_name}}.
                     </mj-text>
                 </mj-column>
             </mj-section>
 
-            <mj-section>
+            <mj-section padding-top="0px">
                 <mj-column>
-                    <mj-text mj-class="p1">
-                        {{custom_message}}
+                    <mj-divider />
+                    <mj-text mj-class="h1" align="left">
+                        {{amount}}
                     </mj-text>
-                    <mj-spacer height="32px" />
-                    <mj-button href="https://vygorai.com/login" align="center">
-                        Explore Classes
+                    <mj-text mj-class="p2" align="left" padding-bottom="0px">
+                        Gift card code
+                    </mj-text>
+                    <mj-text mj-class="p1" align="left" font-weight="bold" letter-spacing="2px">
+                        {{code}}
+                    </mj-text>
+                    <mj-raw>
+                        {{#if expires_at}}
+                    </mj-raw>
+                    <mj-text mj-class="p2" align="left" padding-top="0px">
+                        Expires {{expires_at}}
+                    </mj-text>
+                    <mj-raw>
+                        {{/if}}
+                    </mj-raw>
+                    <mj-divider />
+                    <mj-text mj-class="p2" align="left">
+                        Enter this code at checkout to apply your balance.
+                    </mj-text>
+                    <mj-button href="https://vygorai.com/login" align="left">
+                        Explore classes
                     </mj-button>
                 </mj-column>
             </mj-section>
 
             <mj-include path="../../components/footer_studio.mjml" />
-
         </mj-wrapper>
     </mj-body>
 </mjml>

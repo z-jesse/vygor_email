@@ -12,7 +12,7 @@
   "error_upcoming_payment": "Action required: upcoming payment issue",
   "error_waitlist_payment_fail": "We couldn't process your waitlist payment",
   "invite_customer": "{{studio_name}} invited you to join",
-  "receive_gift_card": "You've received a gift card from {{studio_name}}",
+  "receive_gift_card": "Your {{amount}} gift card for {{studio_name}}",
   "substitution_request": "Substitution request for {{class_name}}",
   "substitution_admin_notif": "Substitution pending approval for {{class_name}}",
   "substitution_approved": "Your substitution request for {{class_name}} has been approved",

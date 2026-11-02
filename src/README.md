@@ -57,6 +57,14 @@
 | invite_link | https://www.google.com |
 | studio_name | Wild Thing |
 
+### receive_gift_card
+| Name | Example |
+|---|---|
+| amount | $100.00 |
+| code | 7KQ2-XM4P-9TRB-H3WN |
+| expires_at | May 1, 2027 (optional) |
+| studio_name | Wild Thing |
+
 ### reset_email
 | Name | Example |
 |---|---|
