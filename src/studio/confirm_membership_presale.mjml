@@ -1,0 +1,35 @@
+<mjml>
+    <mj-head>
+        <mj-include path="../../styles.mjml" />
+        <mj-preview>Your spot is reserved. You won't be charged until {{studio_name}} opens.</mj-preview>
+    </mj-head>
+    <mj-body>
+        <mj-wrapper>
+            <mj-include path="../../components/header_studio.mjml" />
+
+            <mj-section>
+                <mj-column>
+                    <mj-text mj-class="p2" align="left">
+                        Hi {{first_name}},<br><br>
+                        Thanks for reserving your spot at {{studio_name}}! This email confirms your purchase.<br><br>
+                        <strong>You have not been charged yet.</strong> Your first payment will be collected when {{studio_name}} opens and your membership begins.
+                    </mj-text>
+                </mj-column>
+            </mj-section>
+
+            <mj-section>
+                <mj-column>
+                    <mj-divider />
+                    <mj-text mj-class="h1" align="left" padding-bottom="0px">
+                        {{membership_name}}
+                    </mj-text>
+                    <mj-text mj-class="p2" align="left">
+                        {{{membership_description}}}
+                    </mj-text>
+                </mj-column>
+            </mj-section>
+
+            <mj-include path="../../components/footer_studio.mjml" />
+        </mj-wrapper>
+    </mj-body>
+</mjml>

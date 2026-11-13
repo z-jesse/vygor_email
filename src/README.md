@@ -40,6 +40,16 @@
 | renewal_date | January 1, 2025 |
 | studio_name | Wild Thing |
 
+### confirm_membership_presale
+Sent when a customer pre-purchases a membership that won't be charged until a future start/opening date.
+
+| Name | Example |
+|---|---|
+| first_name | John |
+| studio_name | Wild Thing |
+| membership_name | Founding Membership |
+| membership_description | Description from the studio (HTML allowed) |
+
 ### confirm_payment
 | Name | Example |
 |---|---|

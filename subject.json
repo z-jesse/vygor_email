@@ -5,6 +5,7 @@
   "confirm_booking": "You're booked for {{class_name}}",
   "confirm_booking_change": "Your booking for {{class_name}} has been updated",
   "confirm_membership": "Welcome to {{membership_name}}",
+  "confirm_membership_presale": "Your {{membership_name}} is reserved",
   "confirm_payment": "Your payment receipt from {{studio_name}}",
   "confirm_waitlist": "You're on the waitlist for {{class_name}}",
   "confirm_waitlist_success": "You're off the waitlist for {{class_name}}",
