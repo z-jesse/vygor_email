@@ -56,6 +56,17 @@ Sent when a customer pre-purchases a membership that won't be charged until a fu
 | item_list | `[{"name": "Default Class Name", "price": "$12.90"},]` |
 | price_total | $12.90 |
 
+### credit_expiration
+Reminder sent before a customer's unused credits expire.
+
+| Name | Example |
+|---|---|
+| first_name | John |
+| studio_name | Wild Thing |
+| credits | 3 Class Credits (count + credit type name, pre-formatted so singular/plural is correct) |
+| membership_name | 10-Class Pack |
+| expiration_date | December 31, 2026 |
+
 ### invite_customer
 | Name | Example |
 |---|---|

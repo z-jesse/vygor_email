@@ -1,0 +1,46 @@
+<mjml>
+    <mj-head>
+        <mj-include path="../../styles.mjml" />
+        <mj-preview>You have {{credits}} left at {{studio_name}}. Use them before {{expiration_date}}.</mj-preview>
+    </mj-head>
+    <mj-body>
+        <mj-wrapper>
+            <mj-include path="../../components/header_studio.mjml" />
+
+            <mj-section padding-bottom="0px">
+                <mj-column>
+                    <mj-text mj-class="h1" align="left">
+                        Your credits expire soon
+                    </mj-text>
+                    <mj-text mj-class="p1" align="left">
+                        Hi {{first_name}}, don't let your credits at {{studio_name}} go to waste. Book a class before they expire.
+                    </mj-text>
+                </mj-column>
+            </mj-section>
+
+            <mj-section padding-top="0px">
+                <mj-column>
+                    <mj-divider />
+                    <mj-text mj-class="h1" align="left" padding-bottom="0px">
+                        {{credits}}
+                    </mj-text>
+                    <mj-text mj-class="p2" align="left" padding-bottom="0px">
+                        {{membership_name}}
+                    </mj-text>
+                    <mj-text mj-class="p1" align="left" font-weight="bold">
+                        Expires {{expiration_date}}
+                    </mj-text>
+                    <mj-divider />
+                    <mj-text mj-class="p2" align="left">
+                        Unused credits can't be used after they expire.
+                    </mj-text>
+                    <mj-button href="https://vygorai.com/login" align="left">
+                        Book a class
+                    </mj-button>
+                </mj-column>
+            </mj-section>
+
+            <mj-include path="../../components/footer_studio.mjml" />
+        </mj-wrapper>
+    </mj-body>
+</mjml>

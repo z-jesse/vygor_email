@@ -9,6 +9,7 @@
   "confirm_payment": "Your payment receipt from {{studio_name}}",
   "confirm_waitlist": "You're on the waitlist for {{class_name}}",
   "confirm_waitlist_success": "You're off the waitlist for {{class_name}}",
+  "credit_expiration": "Reminder: your {{studio_name}} credits expire {{expiration_date}}",
   "error_payment": "We couldn't process your payment",
   "error_upcoming_payment": "Action required: upcoming payment issue",
   "error_waitlist_payment_fail": "We couldn't process your waitlist payment",
